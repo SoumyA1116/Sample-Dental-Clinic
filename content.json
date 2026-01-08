@@ -1,0 +1,74 @@
+
+{
+  "clinicName": "Elite Dental Studio",
+  "tagline": "Crafting Radiant Smiles with Modern Precision.",
+  "heroImage": "https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&q=80&w=1920",
+  "phone": "+91 98765 43210",
+  "whatsapp": "919876543210",
+  "email": "concierge@elitedental.in",
+  "address": "Level 4, Signature Towers, MG Road, Gurgaon, Haryana 122002",
+  "googleMapsUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14034.426297374353!2d77.0673078!3d28.4594965!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d191244e8241d%3A0xc3f98c76044737a2!2sSignature%20Towers!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin",
+  "timings": {
+    "weekdays": "10:00 AM - 08:00 PM",
+    "weekends": "10:00 AM - 04:00 PM (Sundays by Appointment)"
+  },
+  "services": [
+    {
+      "id": "1",
+      "title": "Digital Smile Design",
+      "description": "Visualise your perfect smile before we even begin with our high-tech digital mapping.",
+      "icon": "✨",
+      "image": "https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      "id": "2",
+      "title": "Invisible Orthodontics",
+      "description": "Straighten your teeth discreetly with premium Clear Aligner technology.",
+      "icon": "💎",
+      "image": "https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      "id": "3",
+      "title": "Laser Dentistry",
+      "description": "Experience pain-free, precise treatments with our advanced soft-tissue laser systems.",
+      "icon": "⚡",
+      "image": "https://images.unsplash.com/photo-1588776814546-1ffce47267a5?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      "id": "4",
+      "title": "Premium Veneers",
+      "description": "Hand-crafted porcelain veneers that mimic the natural translucency of your teeth.",
+      "icon": "🦷",
+      "image": "https://images.unsplash.com/photo-1460672985063-6764ac8b9c74?auto=format&fit=crop&q=80&w=800"
+    }
+  ],
+  "doctors": [
+    {
+      "id": "dr1",
+      "name": "Dr. Aryan Sharma",
+      "designation": "MDS - Prosthodontics & Implantology",
+      "specialty": "Aesthetic Smile Architect",
+      "experience": "12+ Years Experience",
+      "image": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      "id": "dr2",
+      "name": "Dr. Meera Kapoor",
+      "designation": "MDS - Orthodontics",
+      "specialty": "Aligner & Braces Specialist",
+      "experience": "10+ Years Experience",
+      "image": "https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&q=80&w=800"
+    }
+  ],
+  "gallery": [
+    { "id": "g1", "url": "https://images.unsplash.com/photo-1629909613654-28e377c37b09", "caption": "Our State-of-the-art operatory" },
+    { "id": "g2", "url": "https://images.unsplash.com/photo-1609840114035-3c981b782dfe", "caption": "Luxury Waiting Lounge" },
+    { "id": "g3", "url": "https://images.unsplash.com/photo-1579684385127-1ef15d508118", "caption": "Sterilization Protocol" },
+    { "id": "g4", "url": "https://images.unsplash.com/photo-1516549655169-df83a0774514", "caption": "Digital Imaging Center" }
+  ],
+  "highlights": [
+    { "title": "Global Standards", "description": "ISO certified clinic with materials sourced from Germany & USA." },
+    { "title": "Comfort First", "description": "Ergonomic dental chairs and stress-free environment." },
+    { "title": "Zero Pain", "description": "Computer-controlled local anesthesia delivery for painless injections." }
+  ]
+}
